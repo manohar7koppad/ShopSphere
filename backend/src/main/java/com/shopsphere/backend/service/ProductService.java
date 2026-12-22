@@ -7,6 +7,11 @@ import com.shopsphere.backend.entity.Product;
 import com.shopsphere.backend.exception.ResourceNotFoundException;
 import com.shopsphere.backend.repository.CategoryRepository;
 import com.shopsphere.backend.repository.ProductRepository;
+import org.jspecify.annotations.NonNull;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.PageRequest;
+import org.springframework.data.domain.Pageable;
+import org.springframework.data.domain.Sort;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -132,5 +137,78 @@ public class ProductService {
                 .map(this::convertToDTO)
                 .toList();
     }
+
+    @Transactional(readOnly = true)
+    public List<ProductResponseDTO> getSortedProducts(String direction){
+        if(!direction.equalsIgnoreCase("asc") &&
+                !direction.equalsIgnoreCase("desc")){
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Invalid sorting direction");
+        }
+
+        Sort sort = direction.equalsIgnoreCase("asc")
+                ? Sort.by("price").ascending()
+                : Sort.by("price").descending();
+
+        return productRepository.findAll(sort)
+                .stream()
+                .map(this::convertToDTO)
+                .toList();
+    }
+
+    @Transactional(readOnly = true)
+    public Page<ProductResponseDTO> getPaginatedProducts(int page, int size){
+
+        if (page < 0 || size < 1 || size > 100) {
+            throw new ResponseStatusException(
+                    HttpStatus.BAD_REQUEST,
+                    "Invalid page number or page size");
+        }
+        Pageable pageable = PageRequest.of(page, size, Sort.by("id").ascending());
+
+        return productRepository.findAll(pageable)
+                .map(this::convertToDTO);
+    }
+
+    @Transactional(readOnly = true)
+    public Page<ProductResponseDTO> filterProducts(
+            String keyword,
+            Long categoryId,
+            BigDecimal minPrice,
+            BigDecimal maxPrice,
+            String direction,
+            int page,
+            int size){
+        if (page < 0 || size < 1 || size > 100) {
+            throw new ResponseStatusException(
+                    HttpStatus.BAD_REQUEST,
+                    "Invalid page number or page size");
+        }
+
+        if (minPrice != null && maxPrice != null &&
+                minPrice.compareTo(maxPrice) > 0) {
+            throw new ResponseStatusException(
+                    HttpStatus.BAD_REQUEST,
+                    "Minimum price cannot exceed maximum price");
+        }
+
+        if (!direction.equalsIgnoreCase("asc") &&
+                !direction.equalsIgnoreCase("desc")) {
+            throw new ResponseStatusException(
+                    HttpStatus.BAD_REQUEST,
+                    "Invalid sorting direction");
+        }
+
+        Sort sort = direction.equalsIgnoreCase("asc")
+                ? Sort.by("price").ascending()
+                : Sort.by("price").descending();
+
+        Pageable pageable = PageRequest.of(
+                page, size, sort.and(Sort.by("id")));
+
+        return productRepository.filterProducts(
+                        keyword, categoryId, minPrice, maxPrice, pageable)
+                .map(this::convertToDTO);
+    }
+
 
 }

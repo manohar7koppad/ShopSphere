@@ -4,6 +4,7 @@ import com.shopsphere.backend.dto.ProductRequestDTO;
 import com.shopsphere.backend.dto.ProductResponseDTO;
 import com.shopsphere.backend.service.ProductService;
 import jakarta.validation.Valid;
+import org.springframework.data.domain.Page;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
@@ -65,5 +66,32 @@ public class ProductController {
             @RequestParam BigDecimal maxPrice
             ){
         return productService.getProductsByPriceRange(minPrice, maxPrice);
+    }
+
+    @GetMapping("/sort")
+    public List<ProductResponseDTO> getSortedProducts(
+            @RequestParam(defaultValue = "asc") String direction){
+        return productService.getSortedProducts(direction);
+    }
+
+    @GetMapping("/paginated")
+    public Page<ProductResponseDTO> getPaginatedProducts(
+            @RequestParam(defaultValue = "0") int page,
+            @RequestParam(defaultValue = "12") int size){
+        return productService.getPaginatedProducts(page, size);
+    }
+
+    @GetMapping("/filter")
+    public Page<ProductResponseDTO> filterProducts(
+            @RequestParam(required = false) String keyword,
+            @RequestParam(required = false) Long categoryId,
+            @RequestParam(required = false) BigDecimal minPrice,
+            @RequestParam(required = false) BigDecimal maxPrice,
+            @RequestParam(defaultValue = "asc") String direction,
+            @RequestParam(defaultValue = "0") int page,
+            @RequestParam(defaultValue = "12") int size){
+        return productService.filterProducts(
+                keyword, categoryId, minPrice, maxPrice,
+                direction, page, size);
     }
 }
