@@ -1,0 +1,1132 @@
+{
+  "products": [
+    {
+      "title": "Oxford Cotton Shirt",
+      "description": "Oxford Cotton Shirt. Fictional demo apparel item for the everyday menswear collection.",
+      "price": 999,
+      "stock": 15,
+      "category": "Men's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Linen Blend Casual Shirt",
+      "description": "Linen Blend Casual Shirt. Fictional demo apparel item for the everyday menswear collection.",
+      "price": 1299,
+      "stock": 32,
+      "category": "Men's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Checked Flannel Shirt",
+      "description": "Checked Flannel Shirt. Fictional demo apparel item for the everyday menswear collection.",
+      "price": 1199,
+      "stock": 49,
+      "category": "Men's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Pique Polo Shirt",
+      "description": "Pique Polo Shirt. Fictional demo apparel item for the everyday menswear collection.",
+      "price": 749,
+      "stock": 66,
+      "category": "Men's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Crew Neck Cotton Tee",
+      "description": "Crew Neck Cotton Tee. Fictional demo apparel item for the everyday menswear collection.",
+      "price": 449,
+      "stock": 83,
+      "category": "Men's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Ribbed Henley Tee",
+      "description": "Ribbed Henley Tee. Fictional demo apparel item for the everyday menswear collection.",
+      "price": 649,
+      "stock": 100,
+      "category": "Men's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Striped Pocket Tee",
+      "description": "Striped Pocket Tee. Fictional demo apparel item for the everyday menswear collection.",
+      "price": 549,
+      "stock": 31,
+      "category": "Men's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Relaxed Graphic Tee",
+      "description": "Relaxed Graphic Tee. Fictional demo apparel item for the everyday menswear collection.",
+      "price": 599,
+      "stock": 48,
+      "category": "Men's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Slim Straight Jeans",
+      "description": "Slim Straight Jeans. Fictional demo apparel item for the everyday menswear collection.",
+      "price": 1599,
+      "stock": 65,
+      "category": "Men's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Stretch Chino Trousers",
+      "description": "Stretch Chino Trousers. Fictional demo apparel item for the everyday menswear collection.",
+      "price": 1299,
+      "stock": 82,
+      "category": "Men's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Tapered Cargo Pants",
+      "description": "Tapered Cargo Pants. Fictional demo apparel item for the everyday menswear collection.",
+      "price": 1499,
+      "stock": 99,
+      "category": "Men's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Fleece Joggers",
+      "description": "Fleece Joggers. Fictional demo apparel item for the everyday menswear collection.",
+      "price": 999,
+      "stock": 30,
+      "category": "Men's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Drawstring Lounge Shorts",
+      "description": "Drawstring Lounge Shorts. Fictional demo apparel item for the everyday menswear collection.",
+      "price": 649,
+      "stock": 47,
+      "category": "Men's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Flat Front Bermuda Shorts",
+      "description": "Flat Front Bermuda Shorts. Fictional demo apparel item for the everyday menswear collection.",
+      "price": 799,
+      "stock": 64,
+      "category": "Men's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Zip Front Hoodie",
+      "description": "Zip Front Hoodie. Fictional demo apparel item for the everyday menswear collection.",
+      "price": 1399,
+      "stock": 81,
+      "category": "Men's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Classic Pullover Sweatshirt",
+      "description": "Classic Pullover Sweatshirt. Fictional demo apparel item for the everyday menswear collection.",
+      "price": 1099,
+      "stock": 98,
+      "category": "Men's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Lightweight Bomber Jacket",
+      "description": "Lightweight Bomber Jacket. Fictional demo apparel item for the everyday menswear collection.",
+      "price": 1999,
+      "stock": 29,
+      "category": "Men's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Denim Trucker Jacket",
+      "description": "Denim Trucker Jacket. Fictional demo apparel item for the everyday menswear collection.",
+      "price": 1799,
+      "stock": 46,
+      "category": "Men's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Quilted Winter Vest",
+      "description": "Quilted Winter Vest. Fictional demo apparel item for the everyday menswear collection.",
+      "price": 1599,
+      "stock": 63,
+      "category": "Men's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Textured Knit Sweater",
+      "description": "Textured Knit Sweater. Fictional demo apparel item for the everyday menswear collection.",
+      "price": 1299,
+      "stock": 80,
+      "category": "Men's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Mandarin Collar Kurta",
+      "description": "Mandarin Collar Kurta. Fictional demo apparel item for the everyday menswear collection.",
+      "price": 899,
+      "stock": 97,
+      "category": "Men's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Woven Pajama Set",
+      "description": "Woven Pajama Set. Fictional demo apparel item for the everyday menswear collection.",
+      "price": 1199,
+      "stock": 28,
+      "category": "Men's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Performance Training Tee",
+      "description": "Performance Training Tee. Fictional demo apparel item for the everyday menswear collection.",
+      "price": 699,
+      "stock": 45,
+      "category": "Men's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Floral Midi Wrap Dress",
+      "description": "Floral Midi Wrap Dress. Fictional demo apparel item for the casual womenswear collection.",
+      "price": 1799,
+      "stock": 62,
+      "category": "Women's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Embroidered Cotton Kurta",
+      "description": "Embroidered Cotton Kurta. Fictional demo apparel item for the casual womenswear collection.",
+      "price": 1099,
+      "stock": 79,
+      "category": "Women's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Pleated Satin Skirt",
+      "description": "Pleated Satin Skirt. Fictional demo apparel item for the casual womenswear collection.",
+      "price": 1249,
+      "stock": 96,
+      "category": "Women's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Wide Leg Linen Trousers",
+      "description": "Wide Leg Linen Trousers. Fictional demo apparel item for the casual womenswear collection.",
+      "price": 1399,
+      "stock": 27,
+      "category": "Women's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "High Rise Straight Jeans",
+      "description": "High Rise Straight Jeans. Fictional demo apparel item for the casual womenswear collection.",
+      "price": 1699,
+      "stock": 44,
+      "category": "Women's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Ribbed Crop Top",
+      "description": "Ribbed Crop Top. Fictional demo apparel item for the casual womenswear collection.",
+      "price": 599,
+      "stock": 61,
+      "category": "Women's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Square Neck Knit Top",
+      "description": "Square Neck Knit Top. Fictional demo apparel item for the casual womenswear collection.",
+      "price": 699,
+      "stock": 78,
+      "category": "Women's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Button Front Blouse",
+      "description": "Button Front Blouse. Fictional demo apparel item for the casual womenswear collection.",
+      "price": 899,
+      "stock": 95,
+      "category": "Women's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Printed Peplum Top",
+      "description": "Printed Peplum Top. Fictional demo apparel item for the casual womenswear collection.",
+      "price": 849,
+      "stock": 26,
+      "category": "Women's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Cotton Tunic Shirt",
+      "description": "Cotton Tunic Shirt. Fictional demo apparel item for the casual womenswear collection.",
+      "price": 949,
+      "stock": 43,
+      "category": "Women's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Chambray Shirt Dress",
+      "description": "Chambray Shirt Dress. Fictional demo apparel item for the casual womenswear collection.",
+      "price": 1499,
+      "stock": 60,
+      "category": "Women's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Tiered Cotton Maxi Dress",
+      "description": "Tiered Cotton Maxi Dress. Fictional demo apparel item for the casual womenswear collection.",
+      "price": 1899,
+      "stock": 77,
+      "category": "Women's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Relaxed Denim Jacket",
+      "description": "Relaxed Denim Jacket. Fictional demo apparel item for the casual womenswear collection.",
+      "price": 1799,
+      "stock": 94,
+      "category": "Women's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Cable Knit Cardigan",
+      "description": "Cable Knit Cardigan. Fictional demo apparel item for the casual womenswear collection.",
+      "price": 1499,
+      "stock": 25,
+      "category": "Women's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Lightweight Zip Hoodie",
+      "description": "Lightweight Zip Hoodie. Fictional demo apparel item for the casual womenswear collection.",
+      "price": 1299,
+      "stock": 42,
+      "category": "Women's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Soft Fleece Joggers",
+      "description": "Soft Fleece Joggers. Fictional demo apparel item for the casual womenswear collection.",
+      "price": 999,
+      "stock": 59,
+      "category": "Women's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Stretch Yoga Leggings",
+      "description": "Stretch Yoga Leggings. Fictional demo apparel item for the casual womenswear collection.",
+      "price": 849,
+      "stock": 76,
+      "category": "Women's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Cotton Lounge Set",
+      "description": "Cotton Lounge Set. Fictional demo apparel item for the casual womenswear collection.",
+      "price": 1399,
+      "stock": 93,
+      "category": "Women's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Printed Palazzo Pants",
+      "description": "Printed Palazzo Pants. Fictional demo apparel item for the casual womenswear collection.",
+      "price": 949,
+      "stock": 24,
+      "category": "Women's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Sleeveless Linen Waistcoat",
+      "description": "Sleeveless Linen Waistcoat. Fictional demo apparel item for the casual womenswear collection.",
+      "price": 1199,
+      "stock": 41,
+      "category": "Women's Fashion",
+      "thumbnail": null
+    },
+    {
+      "title": "Mesh Walking Sneakers",
+      "description": "Mesh Walking Sneakers. Fictional demo footwear item for everyday and activity-based styling.",
+      "price": 1599,
+      "stock": 58,
+      "category": "Footwear",
+      "thumbnail": null
+    },
+    {
+      "title": "Canvas Low Top Trainers",
+      "description": "Canvas Low Top Trainers. Fictional demo footwear item for everyday and activity-based styling.",
+      "price": 1199,
+      "stock": 75,
+      "category": "Footwear",
+      "thumbnail": null
+    },
+    {
+      "title": "Cushioned Running Trainers",
+      "description": "Cushioned Running Trainers. Fictional demo footwear item for everyday and activity-based styling.",
+      "price": 2399,
+      "stock": 92,
+      "category": "Footwear",
+      "thumbnail": null
+    },
+    {
+      "title": "Slip On Canvas Shoes",
+      "description": "Slip On Canvas Shoes. Fictional demo footwear item for everyday and activity-based styling.",
+      "price": 999,
+      "stock": 23,
+      "category": "Footwear",
+      "thumbnail": null
+    },
+    {
+      "title": "Lace Up Derby Shoes",
+      "description": "Lace Up Derby Shoes. Fictional demo footwear item for everyday and activity-based styling.",
+      "price": 1999,
+      "stock": 40,
+      "category": "Footwear",
+      "thumbnail": null
+    },
+    {
+      "title": "Suede Style Loafers",
+      "description": "Suede Style Loafers. Fictional demo footwear item for everyday and activity-based styling.",
+      "price": 1799,
+      "stock": 57,
+      "category": "Footwear",
+      "thumbnail": null
+    },
+    {
+      "title": "Waterproof Hiking Boots",
+      "description": "Waterproof Hiking Boots. Fictional demo footwear item for everyday and activity-based styling.",
+      "price": 2799,
+      "stock": 74,
+      "category": "Footwear",
+      "thumbnail": null
+    },
+    {
+      "title": "Flexible Gym Trainers",
+      "description": "Flexible Gym Trainers. Fictional demo footwear item for everyday and activity-based styling.",
+      "price": 1899,
+      "stock": 91,
+      "category": "Footwear",
+      "thumbnail": null
+    },
+    {
+      "title": "Classic Court Sneakers",
+      "description": "Classic Court Sneakers. Fictional demo footwear item for everyday and activity-based styling.",
+      "price": 1699,
+      "stock": 22,
+      "category": "Footwear",
+      "thumbnail": null
+    },
+    {
+      "title": "Cork Footbed Sandals",
+      "description": "Cork Footbed Sandals. Fictional demo footwear item for everyday and activity-based styling.",
+      "price": 1099,
+      "stock": 39,
+      "category": "Footwear",
+      "thumbnail": null
+    },
+    {
+      "title": "Adjustable Trail Sandals",
+      "description": "Adjustable Trail Sandals. Fictional demo footwear item for everyday and activity-based styling.",
+      "price": 1399,
+      "stock": 56,
+      "category": "Footwear",
+      "thumbnail": null
+    },
+    {
+      "title": "Everyday Ballet Flats",
+      "description": "Everyday Ballet Flats. Fictional demo footwear item for everyday and activity-based styling.",
+      "price": 999,
+      "stock": 73,
+      "category": "Footwear",
+      "thumbnail": null
+    },
+    {
+      "title": "Block Heel Sandals",
+      "description": "Block Heel Sandals. Fictional demo footwear item for everyday and activity-based styling.",
+      "price": 1499,
+      "stock": 90,
+      "category": "Footwear",
+      "thumbnail": null
+    },
+    {
+      "title": "Padded House Slippers",
+      "description": "Padded House Slippers. Fictional demo footwear item for everyday and activity-based styling.",
+      "price": 599,
+      "stock": 21,
+      "category": "Footwear",
+      "thumbnail": null
+    },
+    {
+      "title": "Textured Pool Slides",
+      "description": "Textured Pool Slides. Fictional demo footwear item for everyday and activity-based styling.",
+      "price": 499,
+      "stock": 38,
+      "category": "Footwear",
+      "thumbnail": null
+    },
+    {
+      "title": "Minimal Silver Dial Watch",
+      "description": "Minimal Silver Dial Watch. Fictional demo timepiece for the accessories collection.",
+      "price": 1199,
+      "stock": 55,
+      "category": "Watches",
+      "thumbnail": null
+    },
+    {
+      "title": "Classic Leather Strap Watch",
+      "description": "Classic Leather Strap Watch. Fictional demo timepiece for the accessories collection.",
+      "price": 1499,
+      "stock": 72,
+      "category": "Watches",
+      "thumbnail": null
+    },
+    {
+      "title": "Rose Gold Tone Mesh Watch",
+      "description": "Rose Gold Tone Mesh Watch. Fictional demo timepiece for the accessories collection.",
+      "price": 1799,
+      "stock": 89,
+      "category": "Watches",
+      "thumbnail": null
+    },
+    {
+      "title": "Numeric Dial Field Watch",
+      "description": "Numeric Dial Field Watch. Fictional demo timepiece for the accessories collection.",
+      "price": 1399,
+      "stock": 20,
+      "category": "Watches",
+      "thumbnail": null
+    },
+    {
+      "title": "Black Resin Digital Watch",
+      "description": "Black Resin Digital Watch. Fictional demo timepiece for the accessories collection.",
+      "price": 999,
+      "stock": 37,
+      "category": "Watches",
+      "thumbnail": null
+    },
+    {
+      "title": "Retro Square Digital Watch",
+      "description": "Retro Square Digital Watch. Fictional demo timepiece for the accessories collection.",
+      "price": 1199,
+      "stock": 54,
+      "category": "Watches",
+      "thumbnail": null
+    },
+    {
+      "title": "Date Window Dress Watch",
+      "description": "Date Window Dress Watch. Fictional demo timepiece for the accessories collection.",
+      "price": 1599,
+      "stock": 71,
+      "category": "Watches",
+      "thumbnail": null
+    },
+    {
+      "title": "Contrast Dial Sport Watch",
+      "description": "Contrast Dial Sport Watch. Fictional demo timepiece for the accessories collection.",
+      "price": 1899,
+      "stock": 88,
+      "category": "Watches",
+      "thumbnail": null
+    },
+    {
+      "title": "Slim White Dial Watch",
+      "description": "Slim White Dial Watch. Fictional demo timepiece for the accessories collection.",
+      "price": 1299,
+      "stock": 19,
+      "category": "Watches",
+      "thumbnail": null
+    },
+    {
+      "title": "Olive Canvas Strap Watch",
+      "description": "Olive Canvas Strap Watch. Fictional demo timepiece for the accessories collection.",
+      "price": 1399,
+      "stock": 36,
+      "category": "Watches",
+      "thumbnail": null
+    },
+    {
+      "title": "Blue Dial Bracelet Watch",
+      "description": "Blue Dial Bracelet Watch. Fictional demo timepiece for the accessories collection.",
+      "price": 1999,
+      "stock": 53,
+      "category": "Watches",
+      "thumbnail": null
+    },
+    {
+      "title": "Dual Time Travel Watch",
+      "description": "Dual Time Travel Watch. Fictional demo timepiece for the accessories collection.",
+      "price": 1699,
+      "stock": 70,
+      "category": "Watches",
+      "thumbnail": null
+    },
+    {
+      "title": "Small Round Dial Watch",
+      "description": "Small Round Dial Watch. Fictional demo timepiece for the accessories collection.",
+      "price": 1099,
+      "stock": 87,
+      "category": "Watches",
+      "thumbnail": null
+    },
+    {
+      "title": "Simple Chronograph Style Watch",
+      "description": "Simple Chronograph Style Watch. Fictional demo timepiece for the accessories collection.",
+      "price": 2499,
+      "stock": 18,
+      "category": "Watches",
+      "thumbnail": null
+    },
+    {
+      "title": "Canvas Daypack",
+      "description": "Canvas Daypack. Fictional demo accessory for everyday use and styling.",
+      "price": 1099,
+      "stock": 35,
+      "category": "Bags and Accessories",
+      "thumbnail": null
+    },
+    {
+      "title": "Compact Crossbody Bag",
+      "description": "Compact Crossbody Bag. Fictional demo accessory for everyday use and styling.",
+      "price": 799,
+      "stock": 52,
+      "category": "Bags and Accessories",
+      "thumbnail": null
+    },
+    {
+      "title": "Structured Office Tote",
+      "description": "Structured Office Tote. Fictional demo accessory for everyday use and styling.",
+      "price": 1599,
+      "stock": 69,
+      "category": "Bags and Accessories",
+      "thumbnail": null
+    },
+    {
+      "title": "Roll Top Travel Backpack",
+      "description": "Roll Top Travel Backpack. Fictional demo accessory for everyday use and styling.",
+      "price": 2199,
+      "stock": 86,
+      "category": "Bags and Accessories",
+      "thumbnail": null
+    },
+    {
+      "title": "Padded Laptop Sleeve",
+      "description": "Padded Laptop Sleeve. Fictional demo accessory for everyday use and styling.",
+      "price": 699,
+      "stock": 17,
+      "category": "Bags and Accessories",
+      "thumbnail": null
+    },
+    {
+      "title": "Zipper Travel Organizer",
+      "description": "Zipper Travel Organizer. Fictional demo accessory for everyday use and styling.",
+      "price": 599,
+      "stock": 34,
+      "category": "Bags and Accessories",
+      "thumbnail": null
+    },
+    {
+      "title": "Bifold Card Wallet",
+      "description": "Bifold Card Wallet. Fictional demo accessory for everyday use and styling.",
+      "price": 549,
+      "stock": 51,
+      "category": "Bags and Accessories",
+      "thumbnail": null
+    },
+    {
+      "title": "Canvas Grocery Tote",
+      "description": "Canvas Grocery Tote. Fictional demo accessory for everyday use and styling.",
+      "price": 399,
+      "stock": 68,
+      "category": "Bags and Accessories",
+      "thumbnail": null
+    },
+    {
+      "title": "Adjustable Woven Belt",
+      "description": "Adjustable Woven Belt. Fictional demo accessory for everyday use and styling.",
+      "price": 399,
+      "stock": 85,
+      "category": "Bags and Accessories",
+      "thumbnail": null
+    },
+    {
+      "title": "Polarized Style Sunglasses",
+      "description": "Polarized Style Sunglasses. Fictional demo accessory for everyday use and styling.",
+      "price": 899,
+      "stock": 16,
+      "category": "Bags and Accessories",
+      "thumbnail": null
+    },
+    {
+      "title": "Soft Woven Scarf",
+      "description": "Soft Woven Scarf. Fictional demo accessory for everyday use and styling.",
+      "price": 499,
+      "stock": 33,
+      "category": "Bags and Accessories",
+      "thumbnail": null
+    },
+    {
+      "title": "Small Zip Pouch",
+      "description": "Small Zip Pouch. Fictional demo accessory for everyday use and styling.",
+      "price": 299,
+      "stock": 50,
+      "category": "Bags and Accessories",
+      "thumbnail": null
+    },
+    {
+      "title": "Gentle Face Cleanser",
+      "description": "Gentle Face Cleanser. Fictional demo personal-care item. No real brand or verified product claims.",
+      "price": 349,
+      "stock": 67,
+      "category": "Beauty and Personal Care",
+      "thumbnail": null
+    },
+    {
+      "title": "Fragrance Free Face Moisturizer",
+      "description": "Fragrance Free Face Moisturizer. Fictional demo personal-care item. No real brand or verified product claims.",
+      "price": 499,
+      "stock": 84,
+      "category": "Beauty and Personal Care",
+      "thumbnail": null
+    },
+    {
+      "title": "Foaming Hand Wash",
+      "description": "Foaming Hand Wash. Fictional demo personal-care item. No real brand or verified product claims.",
+      "price": 249,
+      "stock": 15,
+      "category": "Beauty and Personal Care",
+      "thumbnail": null
+    },
+    {
+      "title": "Shea Body Lotion",
+      "description": "Shea Body Lotion. Fictional demo personal-care item. No real brand or verified product claims.",
+      "price": 399,
+      "stock": 32,
+      "category": "Beauty and Personal Care",
+      "thumbnail": null
+    },
+    {
+      "title": "Refreshing Shower Gel",
+      "description": "Refreshing Shower Gel. Fictional demo personal-care item. No real brand or verified product claims.",
+      "price": 299,
+      "stock": 49,
+      "category": "Beauty and Personal Care",
+      "thumbnail": null
+    },
+    {
+      "title": "Hydrating Lip Balm",
+      "description": "Hydrating Lip Balm. Fictional demo personal-care item. No real brand or verified product claims.",
+      "price": 199,
+      "stock": 66,
+      "category": "Beauty and Personal Care",
+      "thumbnail": null
+    },
+    {
+      "title": "Daily Hair Shampoo",
+      "description": "Daily Hair Shampoo. Fictional demo personal-care item. No real brand or verified product claims.",
+      "price": 399,
+      "stock": 83,
+      "category": "Beauty and Personal Care",
+      "thumbnail": null
+    },
+    {
+      "title": "Smooth Finish Hair Conditioner",
+      "description": "Smooth Finish Hair Conditioner. Fictional demo personal-care item. No real brand or verified product claims.",
+      "price": 399,
+      "stock": 100,
+      "category": "Beauty and Personal Care",
+      "thumbnail": null
+    },
+    {
+      "title": "Wide Tooth Hair Comb",
+      "description": "Wide Tooth Hair Comb. Fictional demo personal-care item. No real brand or verified product claims.",
+      "price": 149,
+      "stock": 31,
+      "category": "Beauty and Personal Care",
+      "thumbnail": null
+    },
+    {
+      "title": "Soft Bristle Makeup Brush Set",
+      "description": "Soft Bristle Makeup Brush Set. Fictional demo personal-care item. No real brand or verified product claims.",
+      "price": 699,
+      "stock": 48,
+      "category": "Beauty and Personal Care",
+      "thumbnail": null
+    },
+    {
+      "title": "Reusable Cotton Face Pads",
+      "description": "Reusable Cotton Face Pads. Fictional demo personal-care item. No real brand or verified product claims.",
+      "price": 299,
+      "stock": 65,
+      "category": "Beauty and Personal Care",
+      "thumbnail": null
+    },
+    {
+      "title": "Travel Grooming Kit",
+      "description": "Travel Grooming Kit. Fictional demo personal-care item. No real brand or verified product claims.",
+      "price": 599,
+      "stock": 82,
+      "category": "Beauty and Personal Care",
+      "thumbnail": null
+    },
+    {
+      "title": "Textured Yoga Mat",
+      "description": "Textured Yoga Mat. Fictional demo fitness accessory for the sporting goods collection.",
+      "price": 899,
+      "stock": 99,
+      "category": "Sports and Fitness",
+      "thumbnail": null
+    },
+    {
+      "title": "Light Resistance Band Set",
+      "description": "Light Resistance Band Set. Fictional demo fitness accessory for the sporting goods collection.",
+      "price": 499,
+      "stock": 30,
+      "category": "Sports and Fitness",
+      "thumbnail": null
+    },
+    {
+      "title": "Adjustable Speed Rope",
+      "description": "Adjustable Speed Rope. Fictional demo fitness accessory for the sporting goods collection.",
+      "price": 399,
+      "stock": 47,
+      "category": "Sports and Fitness",
+      "thumbnail": null
+    },
+    {
+      "title": "Foam Massage Roller",
+      "description": "Foam Massage Roller. Fictional demo fitness accessory for the sporting goods collection.",
+      "price": 699,
+      "stock": 64,
+      "category": "Sports and Fitness",
+      "thumbnail": null
+    },
+    {
+      "title": "Pair of Training Cones",
+      "description": "Pair of Training Cones. Fictional demo fitness accessory for the sporting goods collection.",
+      "price": 249,
+      "stock": 81,
+      "category": "Sports and Fitness",
+      "thumbnail": null
+    },
+    {
+      "title": "Soft Grip Exercise Dumbbells",
+      "description": "Soft Grip Exercise Dumbbells. Fictional demo fitness accessory for the sporting goods collection.",
+      "price": 1299,
+      "stock": 98,
+      "category": "Sports and Fitness",
+      "thumbnail": null
+    },
+    {
+      "title": "Indoor Training Football",
+      "description": "Indoor Training Football. Fictional demo fitness accessory for the sporting goods collection.",
+      "price": 799,
+      "stock": 29,
+      "category": "Sports and Fitness",
+      "thumbnail": null
+    },
+    {
+      "title": "Badminton Practice Racket",
+      "description": "Badminton Practice Racket. Fictional demo fitness accessory for the sporting goods collection.",
+      "price": 999,
+      "stock": 46,
+      "category": "Sports and Fitness",
+      "thumbnail": null
+    },
+    {
+      "title": "Table Tennis Practice Paddle",
+      "description": "Table Tennis Practice Paddle. Fictional demo fitness accessory for the sporting goods collection.",
+      "price": 599,
+      "stock": 63,
+      "category": "Sports and Fitness",
+      "thumbnail": null
+    },
+    {
+      "title": "Mini Pilates Exercise Ball",
+      "description": "Mini Pilates Exercise Ball. Fictional demo fitness accessory for the sporting goods collection.",
+      "price": 499,
+      "stock": 80,
+      "category": "Sports and Fitness",
+      "thumbnail": null
+    },
+    {
+      "title": "Adjustable Ankle Weights",
+      "description": "Adjustable Ankle Weights. Fictional demo fitness accessory for the sporting goods collection.",
+      "price": 799,
+      "stock": 97,
+      "category": "Sports and Fitness",
+      "thumbnail": null
+    },
+    {
+      "title": "Training Water Bottle",
+      "description": "Training Water Bottle. Fictional demo fitness accessory for the sporting goods collection.",
+      "price": 399,
+      "stock": 28,
+      "category": "Sports and Fitness",
+      "thumbnail": null
+    },
+    {
+      "title": "Breathable Gym Gloves",
+      "description": "Breathable Gym Gloves. Fictional demo fitness accessory for the sporting goods collection.",
+      "price": 449,
+      "stock": 45,
+      "category": "Sports and Fitness",
+      "thumbnail": null
+    },
+    {
+      "title": "Foldable Exercise Mat",
+      "description": "Foldable Exercise Mat. Fictional demo fitness accessory for the sporting goods collection.",
+      "price": 1199,
+      "stock": 62,
+      "category": "Sports and Fitness",
+      "thumbnail": null
+    },
+    {
+      "title": "Stretching Exercise Strap",
+      "description": "Stretching Exercise Strap. Fictional demo fitness accessory for the sporting goods collection.",
+      "price": 299,
+      "stock": 79,
+      "category": "Sports and Fitness",
+      "thumbnail": null
+    },
+    {
+      "title": "The Lantern at Willow Creek",
+      "description": "An imagined mystery about a missing letter and a riverside village.",
+      "price": 349,
+      "stock": 96,
+      "category": "Books",
+      "thumbnail": null
+    },
+    {
+      "title": "A Map of Quiet Roads",
+      "description": "A fictional travel story about unexpected friendships.",
+      "price": 299,
+      "stock": 27,
+      "category": "Books",
+      "thumbnail": null
+    },
+    {
+      "title": "The Paper Garden",
+      "description": "A fictional tale of a gardener and a collection of old notebooks.",
+      "price": 399,
+      "stock": 44,
+      "category": "Books",
+      "thumbnail": null
+    },
+    {
+      "title": "Midnight at Blue Harbor",
+      "description": "A fictional coastal detective adventure.",
+      "price": 449,
+      "stock": 61,
+      "category": "Books",
+      "thumbnail": null
+    },
+    {
+      "title": "Letters from the Hill House",
+      "description": "An imagined family drama told through letters.",
+      "price": 349,
+      "stock": 78,
+      "category": "Books",
+      "thumbnail": null
+    },
+    {
+      "title": "The Clockmaker's Apprentice",
+      "description": "A fictional historical adventure about a young inventor.",
+      "price": 399,
+      "stock": 95,
+      "category": "Books",
+      "thumbnail": null
+    },
+    {
+      "title": "Beyond the Amber Dunes",
+      "description": "An imagined fantasy journey across a desert kingdom.",
+      "price": 449,
+      "stock": 26,
+      "category": "Books",
+      "thumbnail": null
+    },
+    {
+      "title": "City of Small Miracles",
+      "description": "A fictional collection of interconnected neighborhood stories.",
+      "price": 329,
+      "stock": 43,
+      "category": "Books",
+      "thumbnail": null
+    },
+    {
+      "title": "The Rainy Day Bookshop",
+      "description": "An imagined story set in a small independent bookstore.",
+      "price": 299,
+      "stock": 60,
+      "category": "Books",
+      "thumbnail": null
+    },
+    {
+      "title": "A Season of Second Chances",
+      "description": "A fictional contemporary story of starting over.",
+      "price": 349,
+      "stock": 77,
+      "category": "Books",
+      "thumbnail": null
+    },
+    {
+      "title": "Patterns in Nature",
+      "description": "A fictional illustrated guide to shapes found in the environment.",
+      "price": 499,
+      "stock": 94,
+      "category": "Books",
+      "thumbnail": null
+    },
+    {
+      "title": "The Curious Kitchen Notebook",
+      "description": "An imagined introduction to everyday kitchen experiments.",
+      "price": 399,
+      "stock": 25,
+      "category": "Books",
+      "thumbnail": null
+    },
+    {
+      "title": "Everyday Numbers Made Simple",
+      "description": "A fictional beginner study guide to practical mathematics.",
+      "price": 399,
+      "stock": 42,
+      "category": "Books",
+      "thumbnail": null
+    },
+    {
+      "title": "First Steps in Coding",
+      "description": "An imagined beginner-friendly guide to programming ideas.",
+      "price": 449,
+      "stock": 59,
+      "category": "Books",
+      "thumbnail": null
+    },
+    {
+      "title": "Building Better Study Habits",
+      "description": "A fictional learning guide for organizing study sessions.",
+      "price": 329,
+      "stock": 76,
+      "category": "Books",
+      "thumbnail": null
+    },
+    {
+      "title": "A Beginner's Sketchbook",
+      "description": "An imagined guide to drawing simple objects and landscapes.",
+      "price": 349,
+      "stock": 93,
+      "category": "Books",
+      "thumbnail": null
+    },
+    {
+      "title": "Gardens for Small Spaces",
+      "description": "A fictional guide to planning compact home gardens.",
+      "price": 399,
+      "stock": 24,
+      "category": "Books",
+      "thumbnail": null
+    },
+    {
+      "title": "The Weekend Maker",
+      "description": "An imagined collection of small craft and design projects.",
+      "price": 429,
+      "stock": 41,
+      "category": "Books",
+      "thumbnail": null
+    },
+    {
+      "title": "Understanding the Night Sky",
+      "description": "A fictional introductory astronomy guide.",
+      "price": 499,
+      "stock": 58,
+      "category": "Books",
+      "thumbnail": null
+    },
+    {
+      "title": "Wonders of the Deep Forest",
+      "description": "An imagined nature guide to forest ecosystems.",
+      "price": 449,
+      "stock": 75,
+      "category": "Books",
+      "thumbnail": null
+    },
+    {
+      "title": "The Little Train to Maple Town",
+      "description": "A fictional children's story about a countryside adventure.",
+      "price": 249,
+      "stock": 92,
+      "category": "Books",
+      "thumbnail": null
+    },
+    {
+      "title": "Milo and the Moon Kite",
+      "description": "An imagined picture book about friendship and imagination.",
+      "price": 249,
+      "stock": 23,
+      "category": "Books",
+      "thumbnail": null
+    },
+    {
+      "title": "The Secret of the Pebble Path",
+      "description": "A fictional children's mystery.",
+      "price": 299,
+      "stock": 40,
+      "category": "Books",
+      "thumbnail": null
+    },
+    {
+      "title": "A Pocketful of Stars",
+      "description": "An imagined collection of gentle bedtime stories.",
+      "price": 279,
+      "stock": 57,
+      "category": "Books",
+      "thumbnail": null
+    },
+    {
+      "title": "The Inventors of Acorn Lane",
+      "description": "A fictional story about children building creative gadgets.",
+      "price": 299,
+      "stock": 74,
+      "category": "Books",
+      "thumbnail": null
+    },
+    {
+      "title": "The Silver River Expedition",
+      "description": "An imagined wilderness adventure novel.",
+      "price": 399,
+      "stock": 91,
+      "category": "Books",
+      "thumbnail": null
+    },
+    {
+      "title": "The Museum of Forgotten Things",
+      "description": "A fictional mystery about unusual museum exhibits.",
+      "price": 449,
+      "stock": 22,
+      "category": "Books",
+      "thumbnail": null
+    },
+    {
+      "title": "Sketches from a Mountain Village",
+      "description": "An imagined collection of short stories set in the hills.",
+      "price": 349,
+      "stock": 39,
+      "category": "Books",
+      "thumbnail": null
+    },
+    {
+      "title": "The Last Morning Ferry",
+      "description": "A fictional story of personal journeys and unexpected meetings.",
+      "price": 399,
+      "stock": 56,
+      "category": "Books",
+      "thumbnail": null
+    },
+    {
+      "title": "A Guide to Everyday Creativity",
+      "description": "A fictional workbook of prompts for creative practice.",
+      "price": 379,
+      "stock": 73,
+      "category": "Books",
+      "thumbnail": null
+    }
+  ]
+}
