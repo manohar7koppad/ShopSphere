@@ -49,6 +49,12 @@ public class SecurityConfig {
                                 "/api/products/**",
                                 "/api/categories",
                                 "/api/categories/**").hasRole("ADMIN")
+                        .requestMatchers(
+                                "/api/cart",
+                                "/api/cart/**").hasRole("CUSTOMER")
+                        .requestMatchers(
+                                "/api/wishlist",
+                                "/api/wishlist/**").hasRole("CUSTOMER")
                         .anyRequest().denyAll()
                 )
                 .exceptionHandling(exception -> exception
