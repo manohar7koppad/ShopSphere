@@ -5,8 +5,7 @@ import com.shopsphere.backend.dto.ProductResponseDTO;
 import com.shopsphere.backend.entity.Category;
 import com.shopsphere.backend.entity.Product;
 import com.shopsphere.backend.exception.ResourceNotFoundException;
-import com.shopsphere.backend.repository.CategoryRepository;
-import com.shopsphere.backend.repository.ProductRepository;
+import com.shopsphere.backend.repository.*;
 import org.jspecify.annotations.NonNull;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
@@ -24,10 +23,21 @@ import java.util.List;
 public class ProductService {
     private final ProductRepository productRepository;
     private final CategoryRepository categoryRepository;
+    private final CartItemRepository cartItemRepository;
+    private final WishlistItemRepository wishlistItemRepository;
+    private final OrderItemRepository orderItemRepository;
 
-    public ProductService(ProductRepository productRepository, CategoryRepository categoryRepository) {
+    public ProductService(
+            ProductRepository productRepository,
+            CategoryRepository categoryRepository,
+            CartItemRepository cartItemRepository,
+            WishlistItemRepository wishlistItemRepository,
+            OrderItemRepository orderItemRepository) {
         this.productRepository = productRepository;
         this.categoryRepository = categoryRepository;
+        this.cartItemRepository = cartItemRepository;
+        this.wishlistItemRepository = wishlistItemRepository;
+        this.orderItemRepository = orderItemRepository;
     }
 
     @Transactional(readOnly = true)
@@ -79,7 +89,7 @@ public class ProductService {
 
     @Transactional
     public ProductResponseDTO updateProduct(Long id, ProductRequestDTO request){
-        Product product = productRepository.findById(id)
+        Product product = productRepository.findByIdForUpdate(id)
                 .orElseThrow(() -> new ResourceNotFoundException("Product not found"));
 
         Category category = categoryRepository.findById(request.getCategoryId())
@@ -98,9 +108,20 @@ public class ProductService {
     }
 
     @Transactional
-    public void deleteProduct(Long id){
-        Product product = productRepository.findById(id)
-                .orElseThrow(() -> new ResourceNotFoundException("Product not found"));
+    public void deleteProduct(Long id) {
+
+        Product product = productRepository.findByIdForUpdate(id)
+                .orElseThrow(() ->
+                        new ResourceNotFoundException("Product not found"));
+
+        if (cartItemRepository.existsByProductId(id)
+                || wishlistItemRepository.existsByProductId(id)
+                || orderItemRepository.existsByProductId(id)) {
+
+            throw new ResponseStatusException(
+                    HttpStatus.CONFLICT,
+                    "Product is referenced by a cart, wishlist or order");
+        }
 
         productRepository.delete(product);
     }
