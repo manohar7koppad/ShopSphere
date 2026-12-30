@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+.brand-gradient {
+    background: linear-gradient(
+        to right,
+        #4C1A42 30%,
+        #50405F 60%,
+        #007C80 100%
+    );
+}
+
+.brand-button {
+    background: linear-gradient(
+        to right,
+        #4C1A42 34%,
+        #50405F 50%,
+        #007C80 66%
+    );
+
+    background-size: 300% 100%;
+    background-position: left center;
+    transition: background-position 0.5s ease-in-out;
+}
+
+.brand-button:hover,
+.brand-button:active,
+.brand-button:focus-visible {
+    background-position: right center;
+}
+
+.admin-product-background {
+    background-color: #241629;
+    background-image:
+        linear-gradient(rgba(25, 15, 35, 0.4), rgba(25, 15, 35, 0.6)),
+        url("/images/admin-products-bg.png");
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+}

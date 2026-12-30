@@ -212,19 +212,26 @@ public class ProductService {
                     "Minimum price cannot exceed maximum price");
         }
 
-        if (!direction.equalsIgnoreCase("asc") &&
-                !direction.equalsIgnoreCase("desc")) {
+        Sort sort;
+
+        if ("default".equalsIgnoreCase(direction)) {
+            sort = Sort.by("id").ascending();
+
+        } else if ("asc".equalsIgnoreCase(direction)) {
+            sort = Sort.by("price").ascending()
+                    .and(Sort.by("id").ascending());
+
+        } else if ("desc".equalsIgnoreCase(direction)) {
+            sort = Sort.by("price").descending()
+                    .and(Sort.by("id").ascending());
+
+        } else {
             throw new ResponseStatusException(
                     HttpStatus.BAD_REQUEST,
                     "Invalid sorting direction");
         }
 
-        Sort sort = direction.equalsIgnoreCase("asc")
-                ? Sort.by("price").ascending()
-                : Sort.by("price").descending();
-
-        Pageable pageable = PageRequest.of(
-                page, size, sort.and(Sort.by("id")));
+        Pageable pageable = PageRequest.of(page, size, sort);
 
         return productRepository.filterProducts(
                         keyword, categoryId, minPrice, maxPrice, pageable)
