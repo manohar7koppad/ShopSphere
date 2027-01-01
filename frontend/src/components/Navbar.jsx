@@ -16,8 +16,15 @@ function Navbar() {
         <nav className="brand-gradient text-white px-6 py-4 flex flex-wrap items-center justify-between gap-4">
 
             <Link to="/" className="flex items-center gap-2 text-2xl font-bold">
-                <ShoppingBag size={28} />
-                ShopSphere
+                <div className="bg-[#F8F6F9] rounded-lg p-1">
+                    <img
+                        src="/images/shopsphere-icon.png"
+                        alt=""
+                        className="w-9 h-9 object-contain"
+                    />
+                </div>
+
+                <span>ShopSphere</span>
             </Link>
 
             <div className="flex gap-6">
@@ -33,6 +40,8 @@ function Navbar() {
                     <>
                         {user.role === "CUSTOMER" && (
                             <>
+                                <Link to="/products">Shop</Link>
+                                <Link to="/my-orders">My orders</Link>
                                 <Link to="/cart">Cart</Link>
                                 <Link to="/wishlist">Wishlist</Link>
                             </>

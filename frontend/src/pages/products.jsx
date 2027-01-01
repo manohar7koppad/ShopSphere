@@ -1,9 +1,15 @@
 import { useEffect, useState } from "react";
+import { useSearchParams } from "react-router";
 import api from "../api/axios";
 import ProductCard from "../components/ProductCard";
 import Pagination from "../components/Pagination";
 
 function Products() {
+
+    const [searchParams, setSearchParams] = useSearchParams();
+
+    const urlCategoryId = searchParams.get("categoryId") || "";
+    const hasCategoryFromUrl = Boolean(urlCategoryId);
 
     const [savedFilters] = useState(() => {
         try {
@@ -19,22 +25,38 @@ function Products() {
     const [loading, setLoading] = useState(true);
     const [error, setError] = useState("");
 
-    const [page, setPage] = useState(savedFilters.page ?? 0);
+    const [page, setPage] = useState(
+        hasCategoryFromUrl ? 0 : savedFilters.page ?? 0
+    );
     const [totalPages, setTotalPages] = useState(0);
 
-    const [searchInput, setSearchInput] = useState(savedFilters.keyword ?? "");
-    const [keyword, setKeyword] = useState(savedFilters.keyword ?? "");
+    const [searchInput, setSearchInput] = useState(
+        hasCategoryFromUrl ? "" : savedFilters.keyword ?? ""
+    );
+    const [keyword, setKeyword] = useState(
+        hasCategoryFromUrl ? "" : savedFilters.keyword ?? ""
+    );
 
     const [categories, setCategories] = useState([]);
-    const [categoryId, setCategoryId] = useState(savedFilters.categoryId ?? "");
+    const [categoryId, setCategoryId] = useState(
+        urlCategoryId || savedFilters.categoryId || ""
+    );
 
-    const [direction, setDirection] = useState(savedFilters.direction ?? "default");
+    const [direction, setDirection] = useState(
+        hasCategoryFromUrl ? "default" : savedFilters.direction ?? "default"
+    );
 
-    const [minPrice, setMinPrice] = useState(savedFilters.priceRange?.min ?? "");
-    const [maxPrice, setMaxPrice] = useState(savedFilters.priceRange?.max ?? "");
+    const [minPrice, setMinPrice] = useState(
+        hasCategoryFromUrl ? "" : savedFilters.priceRange?.min ?? ""
+    );
+    const [maxPrice, setMaxPrice] = useState(
+        hasCategoryFromUrl ? "" : savedFilters.priceRange?.max ?? ""
+    );
 
     const [priceRange, setPriceRange] = useState(
-        savedFilters.priceRange ?? { min: "", max: "" }
+        hasCategoryFromUrl
+            ? { min: "", max: "" }
+            : savedFilters.priceRange ?? { min: "", max: "" }
     );
 
     const [priceError, setPriceError] = useState("");
@@ -94,6 +116,26 @@ function Products() {
             });
     }, []);
 
+    useEffect(() => {
+        if (!urlCategoryId) return;
+
+        setSearchInput("");
+        setKeyword("");
+
+        setDirection("default");
+
+        setMinPrice("");
+        setMaxPrice("");
+
+        setPriceRange({ min: "", max: "" });
+
+        setPriceError("");
+        setError("");
+        setPage(0);
+        setLoading(true);
+
+    }, [urlCategoryId]);
+
     function handlePageChange(newPage) {
         if (newPage === page) return;
 
@@ -116,10 +158,22 @@ function Products() {
     }
 
     function handleCategoryChange(event) {
+        const selectedCategory = event.target.value;
+
         setLoading(true);
         setError("");
-        setCategoryId(event.target.value);
+        setCategoryId(selectedCategory);
         setPage(0);
+
+        const nextParams = new URLSearchParams(searchParams);
+
+        if (selectedCategory) {
+            nextParams.set("categoryId", selectedCategory);
+        } else {
+            nextParams.delete("categoryId");
+        }
+
+        setSearchParams(nextParams, { replace: true });
     }
 
     function handleSortChange(event) {
@@ -163,6 +217,10 @@ function Products() {
         setError("");
         setLoading(true);
         setPage(0);
+
+        const nextParams = new URLSearchParams(searchParams);
+        nextParams.delete("categoryId");
+        setSearchParams(nextParams, { replace: true });
     }
 
     return (

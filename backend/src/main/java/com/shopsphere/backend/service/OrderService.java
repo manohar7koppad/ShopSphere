@@ -160,6 +160,23 @@ public class OrderService {
                 .toList();
     }
 
+    @Transactional(readOnly = true)
+    public List<OrderResponseDTO> getMyOrders(String email) {
+
+        User user = getCurrentUser(email);
+
+        return orderRepository
+                .findByUser_IdOrderByCreatedAtDesc(user.getId())
+                .stream()
+                .map(order -> {
+                    List<OrderItem> items = orderItemRepository
+                            .findByCustomerOrderId(order.getId());
+
+                    return convertToResponse(order, items);
+                })
+                .toList();
+    }
+
     @Transactional
     public OrderResponseDTO updateOrderStatus(
             Long orderId, OrderStatusUpdateDTO request) {

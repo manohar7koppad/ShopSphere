@@ -37,3 +37,89 @@
     background-position: center;
     min-height: 100vh;
 }
+
+.splash-screen {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: #F8F6F9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: splashFadeOut 0.4s ease-in-out 1.8s forwards;
+    pointer-events: none;
+}
+
+.splash-logo {
+    display: flex;
+    align-items: center;
+    animation: cartRollIn 0.6s ease-out forwards;
+}
+
+.splash-cart {
+    width: clamp(74px, 16vw, 145px);
+    flex-shrink: 0;
+    position: relative;
+    z-index: 2;
+}
+
+.splash-wordmark-reveal {
+    font-size: clamp(1.5rem, 6vw, 4rem);
+    max-width: 0;
+    overflow: hidden;
+    animation: revealWordmark 0.9s ease-in-out 0.6s forwards;
+}
+
+.splash-wordmark {
+    width: max-content;
+    white-space: nowrap;
+    font-weight: 800;
+    letter-spacing: -0.045em;
+    line-height: 1.2;
+    transform: translateX(-100%);
+    animation: slideWordmark 0.9s ease-in-out 0.6s forwards;
+}
+
+.splash-shop {
+    color: #4C1A42;
+}
+
+.splash-sphere {
+    color: #007C80;
+}
+
+@keyframes cartRollIn {
+    from {
+        transform: translateX(-65vw);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+@keyframes revealWordmark {
+    from {
+        max-width: 0;
+    }
+    to {
+        max-width: 7em;
+    }
+}
+
+@keyframes slideWordmark {
+    from {
+        transform: translateX(-100%);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+@keyframes splashFadeOut {
+    from {
+        opacity: 1;
+    }
+    to {
+        opacity: 0;
+    }
+}

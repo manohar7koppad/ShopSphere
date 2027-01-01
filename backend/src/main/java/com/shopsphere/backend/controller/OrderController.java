@@ -34,6 +34,11 @@ public class OrderController {
         return response;
     }
 
+    @GetMapping("/my-orders")
+    public List<OrderResponseDTO> getMyOrders(Authentication auth) {
+        return orderService.getMyOrders(auth.getName());
+    }
+
     @GetMapping
     public List<OrderResponseDTO> getAllOrders() {
         return orderService.getAllOrders();

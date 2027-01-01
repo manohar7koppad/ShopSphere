@@ -64,6 +64,9 @@ public class SecurityConfig {
                                 "/api/orders/checkout").hasRole("CUSTOMER")
 
                         .requestMatchers(HttpMethod.GET,
+                                "/api/orders/my-orders").hasRole("CUSTOMER")
+
+                        .requestMatchers(HttpMethod.GET,
                                 "/api/orders").hasRole("ADMIN")
 
                         .requestMatchers(HttpMethod.PATCH,

@@ -14,6 +14,7 @@ public interface CustomerOrderRepository
         extends JpaRepository<CustomerOrder, Long> {
 
     List<CustomerOrder> findAllByOrderByCreatedAtDesc();
+    List<CustomerOrder> findByUser_IdOrderByCreatedAtDesc(Long userId);
 
     @Lock(LockModeType.PESSIMISTIC_WRITE)
     @Query("SELECT o FROM CustomerOrder o WHERE o.id = :id")

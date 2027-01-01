@@ -18,6 +18,7 @@ import AddCategory from "./pages/admin/AddCategory";
 import EditCategory from "./pages/admin/EditCategory";
 import ManageOrders from "./pages/admin/ManageOrders";
 import ManageUsers from "./pages/admin/ManageUsers";
+import MyOrders from "./pages/MyOrders";
 
 
 function App() {
@@ -35,6 +36,7 @@ function App() {
                     <Route path="/cart" element={<Cart />} />
                     <Route path="/checkout" element={<Checkout />} />
                     <Route path="/wishlist" element={<Wishlist />} />
+                    <Route path="/my-orders" element={<MyOrders />} />
                 </Route>
 
                 <Route element={<ProtectedRoute allowedRole="ADMIN" />}>
